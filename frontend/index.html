@@ -1,0 +1,118 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pathao SafeTrack</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Pathao SafeTrack</h1>
+        <p>Safety and Crime Reporting Management System</p>
+    </header>
+
+    <main>
+        <section>
+            <h2>Submit Incident Report</h2>
+
+            <form id="reportForm">
+                <input type="hidden" id="reportId">
+
+                <label for="riderName">Rider Name</label>
+                <input type="text" id="riderName" required>
+
+                <label for="incidentType">Incident Type</label>
+                <select id="incidentType" required>
+                    <option value="">Select incident type</option>
+                    <option value="Theft">Theft</option>
+                    <option value="Harassment">Harassment</option>
+                    <option value="Accident">Accident</option>
+                    <option value="Threat">Threat</option>
+                    <option value="Other">Other</option>
+                </select>
+
+                <label for="location">Incident Location</label>
+                <input type="text" id="location" required>
+
+                <label for="incidentDate">Incident Date</label>
+                <input type="date" id="incidentDate" required>
+
+                <label for="description">Description</label>
+                <textarea id="description" required></textarea>
+
+                <label for="status">Report Status (Management)</label>
+                <select id="status">
+                    <option value="Pending">Pending</option>
+                    <option value="Investigating">Investigating</option>
+                    <option value="Resolved">Resolved</option>
+                </select>
+
+                <label for="adminRemarks">Management Remarks</label>
+                <textarea id="adminRemarks"></textarea>
+
+                <button type="submit" id="submitButton">
+                    Submit Report
+                </button>
+
+                <button type="button" id="cancelButton" hidden>
+                    Cancel Edit
+                </button>
+            </form>
+
+            <p id="message" role="status"></p>
+        </section>
+
+        <section>
+            <h2>Management Dashboard</h2>
+
+            <label for="searchInput">Search Reports</label>
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search by rider or incident type"
+            >
+
+            <label for="filterStatus">Filter by Status</label>
+            <select id="filterStatus">
+                <option value="">All Reports</option>
+                <option value="Pending">Pending</option>
+                <option value="Investigating">Investigating</option>
+                <option value="Resolved">Resolved</option>
+            </select>
+
+            <button type="button" id="refreshButton">
+                Refresh Reports
+            </button>
+
+            <p id="reportCount">Total Reports: 0</p>
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Rider</th>
+                            <th>Incident</th>
+                            <th>Location</th>
+                            <th>Date</th>
+                            <th>Status</th>
+                            <th>Remarks</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody id="reportTable">
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Pathao SafeTrack - Academic Information System Prototype</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

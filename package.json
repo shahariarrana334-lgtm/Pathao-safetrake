@@ -1,0 +1,26 @@
+{
+  "name": "pathao-safetrake",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test",
+    "start": "node backend/server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shahariarrana334-lgtm/Pathao-safetrake.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/shahariarrana334-lgtm/Pathao-safetrake/issues"
+  },
+  "homepage": "https://github.com/shahariarrana334-lgtm/Pathao-safetrake#readme",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.3.0"
+  }
+}

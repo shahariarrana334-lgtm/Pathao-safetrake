@@ -1,0 +1,12 @@
+[
+  {
+    "id": "test-001",
+    "riderName": "Test Rider",
+    "incidentType": "Accident",
+    "location": "Dublin",
+    "description": "Testing database",
+    "incidentDate": "2026-12-13",
+    "status": "Pending",
+    "adminRemarks": ""
+  }
+]
