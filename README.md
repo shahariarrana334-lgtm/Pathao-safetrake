@@ -1,4 +1,4 @@
-Pathao SafeTrack is a school project. It is a working model of an information system. The goal is to handle rider safety and to keep track of incident and crime reports.
+Pathao SafeTrack is a project. It is a working model of an information system. The goal is to handle rider safety and to keep track of incident and crime reports.
 
 Riders can send in reports about what happened. Managers can then look at those reports. They can search them, narrow them down, change them or remove them.
 
@@ -168,8 +168,3 @@ Latest test result:
 
 **Note:** Start the backend before you run the integration tests. The database test swaps out what is in `data/reports.json` for sample data.
 
-## 10. Academic Purpose
-
-Pathao SafeTrack is a school project. It is a working model of an information system. It shows how incident reports get filed, how data gets managed and how the frontend talks to the backend.
-
-The project runs on sample data only. It is not meant for emergency reporting or for use in production.
