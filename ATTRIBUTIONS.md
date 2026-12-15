@@ -24,6 +24,3 @@ The following technologies were used:
 - Git and GitHub
 
 
-## 4. Acknowledgement
-
-All AI assistance and technologies used in this academic project are acknowledged for transparency.
